@@ -4,6 +4,8 @@ ANNIE is my first AI project, originally built in June and July 2025. It is a lo
 
 This repository is an archival public release of that original project. The rough edges are intentional: it has been cleaned for safe publication, not redesigned or modernized.
 
+The source is available only for private, non-commercial, non-production evaluation under the custom license in this repository. It is not open-source software.
+
 ## What is here
 
 - A simple command-line chat loop backed by Ollama
@@ -80,3 +82,9 @@ The historical model names remain in the source. At minimum, the command-line ch
 ## Scope
 
 This is an early experimental harness, not a production agent framework. Some optional branches depend on the original local model setup and some are incomplete. The repository is published to preserve and show the first working ANNIE architecture as it existed, without pretending it was more finished than it was.
+
+## License
+
+ANNIE is source-available under the [ANNIE Evaluation-Only Source License 1.0](LICENSE.md). You may clone and run it, and make only private local configuration or compatibility changes needed for non-commercial testing and evaluation in a non-production environment.
+
+Production use, public deployment, internal business use, commercial use, sale, monetization, hosted services, redistribution, and publication of modified versions are prohibited without a separate written agreement from the copyright holder. Third-party APIs, models, services, and dependencies remain governed by their providers' own terms, licenses, privacy policies, pricing, and usage rules.
