@@ -1,0 +1,60 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python and editor state
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.venv_auto/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# Downloaded models and machine-local runtimes
+huggingface/
+tesseract/
+.cache/
+models/
+*.safetensors
+*.gguf
+*.onnx
+*.ckpt
+*.pth
+*.pt
+*.bin
+
+# Private memory and learned runtime state
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+correction_cache.json
+**/correction_cache.json
+vocab_custom.json
+**/vocab_custom.json
+intent_examples.json
+**/intent_examples.json
+slang_map.json
+slang_seed.txt
+
+# Private voice references and generated output
+voice/*.wav
+patches/
+tmp_review_pass.txt
+patch_result.txt
+*.log
+*.stderr
+*.stdout
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
